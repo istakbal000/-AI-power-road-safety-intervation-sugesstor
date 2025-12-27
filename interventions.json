@@ -1,0 +1,222 @@
+[
+  {
+    "intervention_id": "RS001",
+    "intervention_name": "Speed Bump",
+    "description": "A raised pavement area across a roadway to control vehicle speed.",
+    "applicable_road_types": ["Urban", "Rural"],
+    "safety_issues_addressed": ["speeding", "pedestrian accidents"],
+    "environmental_considerations": "Effective in dry and wet conditions. May cause noise and discomfort to vehicle occupants.",
+    "specifications": "Height: 7.5-10 cm, Width: 3.5-4 m, Ramp slope: 1:15 to 1:20. Refer to IRC:99 for detailed specifications.",
+    "references": ["IRC:99-2018"],
+    "implementation_notes": "Should be well-lit and marked with warning signs. Not recommended on major highways or emergency routes."
+  },
+  {
+    "intervention_id": "RS002",
+    "intervention_name": "Rumble Strips",
+    "description": "Grooved patterns on the pavement that cause vibration and audible rumbling to alert drivers.",
+    "applicable_road_types": ["National Highway", "State Highway"],
+    "safety_issues_addressed": ["lane departure", "drowsy driving", "speeding"],
+    "environmental_considerations": "Can be noisy for nearby residents. Less effective when covered by snow or ice.",
+    "specifications": "Typically installed on shoulders or along the centerline. Refer to IRC:SP:84 for guidance.",
+    "references": ["IRC:SP:84-2019"],
+    "implementation_notes": "Effective for reducing run-off-road crashes. Should be used judiciously in residential areas due to noise."
+  },
+  {
+    "intervention_id": "RS003",
+    "intervention_name": "Zebra Crossing",
+    "description": "Marked pedestrian crossing with alternating dark and light stripes.",
+    "applicable_road_types": ["Urban"],
+    "safety_issues_addressed": ["pedestrian accidents"],
+    "environmental_considerations": "Visibility can be reduced in heavy rain or fog.",
+    "specifications": "Stripes should be 500mm wide. Crossing width should be 2-4m. Refer to IRC:35 for marking standards.",
+    "references": ["IRC:35-2015"],
+    "implementation_notes": "Should be accompanied by proper signage and lighting. Consider raised zebra crossings in high pedestrian traffic areas."
+  },
+  {
+    "intervention_id": "RS004",
+    "intervention_name": "Warning Signs",
+    "description": "Signs that indicate a potential hazard, obstruction, or condition ahead.",
+    "applicable_road_types": ["National Highway", "State Highway", "Urban", "Rural"],
+    "safety_issues_addressed": ["poor visibility", "sharp curves", "intersections"],
+    "environmental_considerations": "Signs should be made of retro-reflective material for night visibility.",
+    "specifications": "Shape, size, and color as per IRC:67. For example, sharp curve signs, school ahead signs.",
+    "references": ["IRC:67-2012"],
+    "implementation_notes": "Placement is critical for effectiveness. Should be placed at an appropriate distance before the hazard."
+  },
+  {
+    "intervention_id": "RS005",
+    "intervention_name": "Guardrails",
+    "description": "A barrier to prevent vehicles from leaving the roadway.",
+    "applicable_road_types": ["National Highway", "State Highway"],
+    "safety_issues_addressed": ["roadside hazards", "steep embankments"],
+    "environmental_considerations": "Can be damaged by heavy impact. Regular inspection is needed.",
+    "specifications": "W-beam or Thrie-beam types are common. Height and post spacing as per IRC:SP:84.",
+    "references": ["IRC:SP:84-2019"],
+    "implementation_notes": "End treatments are important to prevent them from becoming a hazard themselves."
+  },
+  {
+    "intervention_id": "RS006",
+    "intervention_name": "Street Lighting",
+    "description": "Artificial lighting on roads to improve visibility at night.",
+    "applicable_road_types": ["Urban", "National Highway"],
+    "safety_issues_addressed": ["poor visibility", "nighttime accidents", "pedestrian safety"],
+    "environmental_considerations": "Can cause light pollution. Energy-efficient options like LED should be used.",
+    "specifications": "Lighting levels and uniformity as per IRC:SP:87. Pole placement should not be a hazard.",
+    "references": ["IRC:SP:87-2019"],
+    "implementation_notes": "Crucial at intersections, pedestrian crossings, and bridges."
+  },
+  {
+    "intervention_id": "RS007",
+    "intervention_name": "Roundabout",
+    "description": "A type of circular intersection where traffic flows in one direction around a central island.",
+    "applicable_road_types": ["Urban", "State Highway"],
+    "safety_issues_addressed": ["intersection collisions", "speeding"],
+    "environmental_considerations": "Requires more space than a conventional intersection.",
+    "specifications": "Design parameters like entry radius, circulatory roadway width as per IRC:SP:41.",
+    "references": ["IRC:SP:41-1994"],
+    "implementation_notes": "Reduces conflict points and severity of accidents. Good for moderate traffic volumes."
+  },
+  {
+    "intervention_id": "RS008",
+    "intervention_name": "Road Studs/Delineators",
+    "description": "Raised markers on the road surface to guide drivers, especially at night or in adverse weather.",
+    "applicable_road_types": ["National Highway", "State Highway", "Urban"],
+    "safety_issues_addressed": ["poor visibility", "lane discipline"],
+    "environmental_considerations": "Can be damaged by snowplows. Should be reflective.",
+    "specifications": "Color and placement as per IRC:35. White for lane markings, red for edge lines.",
+    "references": ["IRC:35-2015"],
+    "implementation_notes": "Very effective in rain and fog when markings are not visible."
+  },
+  {
+    "intervention_id": "RS009",
+    "intervention_name": "Median Barriers",
+    "description": "A barrier in the median of a divided highway to prevent vehicles from crossing into opposing traffic.",
+    "applicable_road_types": ["National Highway", "State Highway"],
+    "safety_issues_addressed": ["head-on collisions"],
+    "environmental_considerations": "Can be concrete or metal. Concrete barriers are more rigid.",
+    "specifications": "Height and shape as per IRC:SP:84. New Jersey type or F-shape are common.",
+    "references": ["IRC:SP:84-2019"],
+    "implementation_notes": "Highly effective in preventing fatal head-on crashes on high-speed roads."
+  },
+  {
+    "intervention_id": "RS010",
+    "intervention_name": "Pedestrian Footpath",
+    "description": "A paved walkway for pedestrians alongside a road.",
+    "applicable_road_types": ["Urban", "Rural"],
+    "safety_issues_addressed": ["pedestrian accidents"],
+    "environmental_considerations": "Should be free of obstructions and well-maintained.",
+    "specifications": "Minimum width of 1.8m. Surface should be non-slip. Refer to IRC:103-2012.",
+    "references": ["IRC:103-2012"],
+    "implementation_notes": "Essential in urban areas with high pedestrian activity."
+  },
+  {
+    "intervention_id": "RS011",
+    "intervention_name": "Shoulder Widening and Paving",
+    "description": "Widening and paving the shoulder of a road to provide a recovery area for errant vehicles.",
+    "applicable_road_types": ["National Highway", "State Highway", "Rural"],
+    "safety_issues_addressed": ["run-off-road crashes", "emergency stops"],
+    "environmental_considerations": "Requires additional right-of-way. Can improve drainage.",
+    "specifications": "Width should be at least 2.5m for national highways. Refer to IRC:73.",
+    "references": ["IRC:73-1980"],
+    "implementation_notes": "Paved shoulders also benefit cyclists."
+  },
+  {
+    "intervention_id": "RS012",
+    "intervention_name": "Curve Improvement",
+    "description": "Improving the geometric design of a horizontal curve to make it safer.",
+    "applicable_road_types": ["National Highway", "State Highway", "Rural"],
+    "safety_issues_addressed": ["crashes on curves", "speeding"],
+    "environmental_considerations": "May require earthwork and land acquisition.",
+    "specifications": "Includes increasing radius, providing superelevation, and improving sight distance. Refer to IRC:73.",
+    "references": ["IRC:73-1980"],
+    "implementation_notes": "Often combined with warning signs and chevron markings."
+  },
+  {
+    "intervention_id": "RS013",
+    "intervention_name": "Traffic Signals",
+    "description": "Signal heads that control the movement of traffic at intersections.",
+    "applicable_road_types": ["Urban", "State Highway"],
+    "safety_issues_addressed": ["intersection collisions", "pedestrian safety"],
+    "environmental_considerations": "Can cause delays if not coordinated properly. Require electricity.",
+    "specifications": "Warrants for installation and design as per IRC:93-1985.",
+    "references": ["IRC:93-1985"],
+    "implementation_notes": "Should have pedestrian signals at crossings. Coordinated signals can improve traffic flow."
+  },
+  {
+    "intervention_id": "RS014",
+    "intervention_name": "Roadside Hazard Removal",
+    "description": "Removing or relocating fixed objects like trees, poles, or signs from the roadside.",
+    "applicable_road_types": ["National Highway", "State Highway", "Rural"],
+    "safety_issues_addressed": ["roadside hazards", "run-off-road crashes"],
+    "environmental_considerations": "May have environmental implications if trees are removed.",
+    "specifications": "A clear zone should be maintained. Refer to IRC:SP:84 for clear zone distances.",
+    "references": ["IRC:SP:84-2019"],
+    "implementation_notes": "If a hazard cannot be removed, it should be shielded with a guardrail."
+  },
+  {
+    "intervention_id": "RS015",
+    "intervention_name": "High-Friction Surface Treatment",
+    "description": "Application of a special aggregate to the pavement surface to increase skid resistance.",
+    "applicable_road_types": ["National Highway", "State Highway"],
+    "safety_issues_addressed": ["skidding accidents", "wet weather crashes"],
+    "environmental_considerations": "The aggregate should be durable and well-bonded.",
+    "specifications": "Applied at critical locations like sharp curves, steep gradients, and approaches to intersections.",
+    "references": ["IRC:SP:101-2014"],
+    "implementation_notes": "Very effective in reducing wet-pavement-related crashes."
+  },
+  {
+    "intervention_id": "RS016",
+    "intervention_name": "Pedestrian Subway/Overpass",
+    "description": "Grade-separated crossings for pedestrians to cross a busy road.",
+    "applicable_road_types": ["Urban", "National Highway"],
+    "safety_issues_addressed": ["pedestrian accidents"],
+    "environmental_considerations": "Can be expensive and require significant space. May have accessibility issues.",
+    "specifications": "Should be well-lit, secure, and accessible with ramps or elevators. Refer to IRC:92-2017.",
+    "references": ["IRC:92-2017"],
+    "implementation_notes": "Often underutilized if not convenient for pedestrians. Location is key."
+  },
+  {
+    "intervention_id": "RS017",
+    "intervention_name": "Variable Message Signs (VMS)",
+    "description": "Electronic signs that display real-time information to drivers about traffic conditions, incidents, or speed limits.",
+    "applicable_road_types": ["National Highway", "Urban"],
+    "safety_issues_addressed": ["congestion", "incidents", "speeding"],
+    "environmental_considerations": "Require power and communication infrastructure.",
+    "specifications": "Should be legible from a distance and messages should be concise.",
+    "references": ["IRC:SP:95-2011"],
+    "implementation_notes": "Part of Intelligent Transportation Systems (ITS). Effective for traffic management."
+  },
+  {
+    "intervention_id": "RS018",
+    "intervention_name": "Chicanes",
+    "description": "A series of tight curves created to slow down traffic.",
+    "applicable_road_types": ["Urban", "Rural"],
+    "safety_issues_addressed": ["speeding"],
+    "environmental_considerations": "Can be created using curbs, planters, or parking bays.",
+    "specifications": "Design should allow passage for larger vehicles like buses and fire trucks.",
+    "references": ["IRC:99-2018"],
+    "implementation_notes": "A form of horizontal traffic calming. More aesthetically pleasing than speed bumps."
+  },
+  {
+    "intervention_id": "RS019",
+    "intervention_name": "Bus Bays",
+    "description": "A designated area at the side of the road for buses to stop without obstructing traffic.",
+    "applicable_road_types": ["Urban", "State Highway"],
+    "safety_issues_addressed": ["congestion", "rear-end collisions"],
+    "environmental_considerations": "Requires extra width. Should be located for passenger convenience and safety.",
+    "specifications": "Length should accommodate the longest bus using the route. Refer to IRC:SP:55-2001.",
+    "references": ["IRC:SP:55-2001"],
+    "implementation_notes": "Improves traffic flow and safety for both bus passengers and other vehicles."
+  },
+  {
+    "intervention_id": "RS020",
+    "intervention_name": "Crash Cushions/Impact Attenuators",
+    "description": "Devices that absorb the kinetic energy of a colliding vehicle to reduce impact forces.",
+    "applicable_road_types": ["National Highway", "State Highway"],
+    "safety_issues_addressed": ["fixed object collisions"],
+    "environmental_considerations": "Can be sacrificial (need replacement after impact) or reusable.",
+    "specifications": "Used to shield fixed hazards like bridge piers, toll plaza booths, and guardrail ends.",
+    "references": ["IRC:SP:84-2019"],
+    "implementation_notes": "Can significantly reduce the severity of injuries in collisions with fixed objects."
+  }
+]
